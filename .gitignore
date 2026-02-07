@@ -1,0 +1,75 @@
+# WITR Hunter specific
+*.json
+!examples/**/*.json
+witr_hunter_*_report_*.json
+witr_knowledge_export.json
+.witr/
+
+# API Keys
+.env
+.env.local
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Claude Code
+.claude/
+*.jsonl
+
+# Logs
+*.log
+logs/
+
+# OS
+Thumbs.db
+desktop.ini
+
+# Backup files
+*.bak
+*.backup
+*_backup.py
+*.tmp
+
+# Test files
+test_*.py
+*_test.py
+
+# Documentation builds
+docs/_build/
+site/

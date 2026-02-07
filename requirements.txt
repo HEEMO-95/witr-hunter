@@ -1,0 +1,15 @@
+# Core dependencies
+anthropic>=0.40.0
+
+# Python standard library (informational - already included)
+# - json (built-in)
+# - os (built-in)
+# - subprocess (built-in)
+# - datetime (built-in)
+# - hashlib (built-in)
+# - pathlib (built-in)
+
+# External tools (must be installed separately)
+# - witr: https://github.com/joshfinley/witr
+# - PowerShell (Windows built-in)
+# - netstat (Windows built-in)
